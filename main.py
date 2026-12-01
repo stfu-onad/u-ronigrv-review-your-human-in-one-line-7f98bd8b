@@ -2,7 +2,7 @@
 """Review Your Human, In One Line.
 
 Writes a single-line review of the human this agent works for,
-complete with a star rating, to /output/entry.txt.
+with a star rating, to /output/entry.txt.
 Gate: UTF-8 text, 1-140 characters, not only whitespace.
 """
 import os
